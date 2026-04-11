@@ -1,6 +1,8 @@
 # rrreg
 Randomized Response Regression Use rrreg (rr) With (In) R Software
 
+https://www.youtube.com/watch?v=itnXhN7z3aM
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
